@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'Edgar Pérez',
-  brand: 'Edgar.dev',
-  role: 'Data Engineer & Cloud Consultant',
+  brand: 'Edgar Pérez',
+  role: 'Software a la medida y datos para turismo',
   location: 'Cancún, México',
   url: 'https://www.edgar-perez.com',
 
@@ -9,8 +9,8 @@ export const SITE = {
   whatsapp: '529983253195',
   email: 'edgar.perez@edgar-perez.com',
 
-  // Redes (PENDIENTE: reemplazar LinkedIn con la URL real)
-  linkedin: 'https://www.linkedin.com/in/EDGAR_LINKEDIN_REAL',
+  // Redes
+  linkedin: 'https://www.linkedin.com/in/edgarpc/',
   github: 'https://github.com/edgarp9504',
 } as const;
 

@@ -11,8 +11,8 @@ interface Props {
 }
 
 const {
-  title = 'Edgar Pérez · Data Engineer & Cloud Consultant',
-  description = 'Data Engineer y Cloud Consultant especializado en pipelines de datos, Azure, AWS, IA empresarial y automatización. Cancún, México.',
+  title = 'Edgar Pérez · Software a la medida para turismo en Cancún',
+  description = 'Sistemas y tableros a la medida para tour operadores, transportadoras y hoteles en Cancún y Riviera Maya: reservas, operación, comisiones y ventas en un solo lugar.',
   image = '/og/home.png',
   type = 'website',
   pubDate,
@@ -68,7 +68,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     "@context": "https://schema.org",
     "@type": type === 'article' ? 'Article' : 'Person',
     "name": "Edgar Pérez",
-    "jobTitle": "Data Engineer & Cloud Consultant",
+    "jobTitle": SITE.role,
     "url": Astro.site,
     "sameAs": [SITE.linkedin, SITE.github],
     "address": { "@type": "PostalAddress", "addressLocality": "Cancún", "addressCountry": "MX" }

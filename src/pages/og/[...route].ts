@@ -9,7 +9,7 @@ const pages: Record<string, { title: string; description: string }> = {
   home: {
     title: `${SITE.name} · ${SITE.role}`,
     description:
-      'Pipelines de datos, Azure, AWS, IA empresarial y automatización. Cancún, México.',
+      'Sistemas y tableros a la medida para tours, transportadoras y hoteles. Cancún y Riviera Maya.',
   },
 };
 

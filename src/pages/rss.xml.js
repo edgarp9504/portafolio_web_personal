@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 export async function GET(context) {
   const posts = await getCollection('blog');
   return rss({
-    title: 'Blog · Edgar Pérez — Data Engineer & Cloud Consultant',
+    title: 'Blog · Edgar Pérez — Software a la medida y datos',
     description: 'Artículos sobre ingeniería de datos, pipelines, Cloud (Azure/AWS) e IA empresarial.',
     site: context.site,
     items: posts

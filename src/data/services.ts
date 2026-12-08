@@ -2,33 +2,27 @@ import type { Service } from './types';
 
 export const services: Service[] = [
   {
-    icon: 'database',
-    title: 'Data Engineering',
-    summary: 'Pipelines ETL/ELT y arquitectura Medallion para datos confiables y escalables.',
-    tags: ['Azure Data Factory', 'AWS Glue', 'Databricks', 'PySpark'],
-  },
-  {
-    icon: 'megaphone',
-    title: 'Automatización de Marketing Data',
-    summary: 'Google Ads, Meta, TikTok y GA4 centralizados y actualizados solos.',
-    tags: ['Google Ads API', 'Meta API', 'GA4', 'Python'],
+    icon: 'search-check',
+    title: 'Diagnóstico de operación',
+    summary: 'Reviso cómo reservas, operas y cobras hoy. Te entrego dónde se pierde tiempo o dinero, un plan priorizado y una mejora rápida.',
+    tags: ['1 semana', 'Precio fijo'],
   },
   {
     icon: 'bar-chart-3',
-    title: 'Dashboards & BI',
-    summary: 'Dashboards en Power BI y Tableau que se entienden de un vistazo.',
-    tags: ['Power BI', 'Tableau', 'DAX'],
+    title: 'Tablero de ventas y finanzas',
+    summary: 'Ventas por canal, agencia y vendedor, comisiones y ocupación en un solo lugar, actualizado solo.',
+    tags: ['2 a 3 semanas', 'Power BI', 'Tableau'],
   },
   {
-    icon: 'plug',
-    title: 'Integraciones API',
-    summary: 'Conecto tus plataformas con FastAPI, Lambda y Azure Functions.',
-    tags: ['FastAPI', 'AWS Lambda', 'REST APIs', 'Webhooks'],
+    icon: 'layout-dashboard',
+    title: 'Sistema a la medida',
+    summary: 'Reservas, operación diaria, comisiones y panel de administración hechos a tu forma de trabajar.',
+    tags: ['Primera versión en 4 a 6 semanas'],
   },
   {
-    icon: 'building-2',
-    title: 'Consultoría de Arquitectura Cloud',
-    summary: 'Audito y rediseño tu stack cloud: más eficiente y económico.',
-    tags: ['Azure Synapse', 'Redshift', 'Snowflake'],
+    icon: 'life-buoy',
+    title: 'Soporte y evolución',
+    summary: 'Mantenimiento, mejoras y reportes nuevos cada mes para que el sistema crezca con tu negocio.',
+    tags: ['Mensual'],
   },
 ];

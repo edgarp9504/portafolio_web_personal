@@ -1,0 +1,86 @@
+---
+import { cases } from '../data/cases';
+---
+
+<section id="cases" class="bg2">
+  <div class="container">
+    <div class="section-label fade-up">Casos</div>
+    <h2 class="section-title fade-up">Sistemas que ya <span class="accent">construí.</span></h2>
+    <p class="section-sub fade-up">Proyectos completos, del levantamiento a la entrega.</p>
+
+    <ul class="case-grid">
+      {cases.map(c => (
+        <li class="case-card fade-up">
+          <div class="case-sector">{c.sector}</div>
+          <h3>{c.title}</h3>
+          <p>{c.summary}</p>
+          <ul class="case-points">
+            {c.points.map(p => <li>{p}</li>)}
+          </ul>
+          {c.link && <a class="case-link" href={c.link.href}>{c.link.label} →</a>}
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .bg2 { background: var(--bg2); }
+  .case-grid {
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+  .case-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+    transition: border-color .3s cubic-bezier(.4,0,.2,1), transform .3s cubic-bezier(.4,0,.2,1);
+  }
+  .case-card:hover { border-color: rgba(45,212,191,.35); transform: translateY(-3px); }
+  .case-sector {
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    color: var(--accent2);
+    font-weight: 600;
+  }
+  .case-card h3 { font-size: 1.15rem; }
+  .case-card p  { font-size: .9rem; color: var(--muted); margin: 0; }
+  .case-points {
+    list-style: none;
+    margin: .4rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+    flex: 1;
+  }
+  .case-points li {
+    font-size: .88rem;
+    color: var(--text);
+    padding-left: 1.1rem;
+    position: relative;
+  }
+  .case-points li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: .55em;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .case-link { font-size: .88rem; font-weight: 600; text-decoration: none; margin-top: .5rem; }
+  .case-link:hover { text-decoration: underline; }
+
+  @media (max-width: 768px) {
+    .case-grid { grid-template-columns: 1fr; }
+  }
+</style>
