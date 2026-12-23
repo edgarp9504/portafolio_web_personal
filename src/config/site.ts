@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'Edgar Pérez',
   brand: 'Edgar Pérez',
-  role: 'Software a la medida y datos para turismo',
+  role: 'Consultor de datos, IA y software para turismo',
   location: 'Cancún, México',
   url: 'https://www.edgar-perez.com',
 

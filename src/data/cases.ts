@@ -3,49 +3,59 @@ export interface CaseStudy {
   title: string;
   summary: string;
   points: string[];
+  value: string;
+  logo: { src: string; alt: string };
   link?: { href: string; label: string };
 }
 
 export const cases: CaseStudy[] = [
   {
-    sector: 'Tours y traslados · Cancún',
-    title: 'Plataforma de reservas para una operadora de tours',
-    summary: 'Sitio público, administración y ventas por WhatsApp sobre una misma base de datos.',
+    sector: 'Jugos del Valle · Santa Clara · 12 soluciones',
+    title: 'Optimización de operaciones e inteligencia comercial',
+    summary: 'Soluciones de software y análisis para mejorar el control de las operaciones comerciales y logísticas.',
     points: [
-      'Reserva de tours y traslados en español e inglés, en pesos o dólares',
-      'Portal para agencias y panel de administración',
-      'Bot de ventas por WhatsApp conectado a las reservas',
+      'Digitalización de pedidos, planificación de abasto y entregas',
+      'Análisis de ventas, objetivos y desempeño de productos',
+      'Seguimiento de inventarios y causas de desabasto',
+      'Validación y conciliación automática de información',
     ],
+    value: 'Mayor control operativo, menos procesos manuales y mejor visibilidad comercial y logística.',
+    logo: { src: '/portfolio/del-valle-santa-clara.webp', alt: 'Jugos del Valle y Santa Clara' },
   },
   {
-    sector: 'Spa y estética',
-    title: 'Web pública y panel de administración para un spa',
-    summary: 'De agendar por WhatsApp y cobrar en cuaderno a una sola plataforma.',
+    sector: 'OXXO · 10 soluciones',
+    title: 'Información confiable para una operación a gran escala',
+    summary: 'Automatización, análisis e integración de información para distintas áreas de negocio.',
     points: [
-      'Catálogo en línea con más de 50 servicios',
-      'Agenda, cobros y tablero financiero',
-      'Reportes en Excel para el cierre de mes',
+      'Organización de información y avisos automatizados a responsables',
+      'Seguimiento de ventas y validación fiscal y contable',
+      'Indicadores de negocio, reciclaje y desperdicio de alimentos',
+      'Integración de datos actualizados de colaboradores',
     ],
-    link: { href: '/blog/gelesha-spa-web-admin', label: 'Leer el caso' },
+    value: 'Menos tareas repetitivas, información más confiable y mayor control de procesos.',
+    logo: { src: '/portfolio/oxxo.webp', alt: 'OXXO' },
   },
   {
-    sector: 'Logística · Consumo masivo',
-    title: 'Sistema de pedidos y logística para una empresa de bebidas',
-    summary: 'Reemplazo de un sistema heredado por una plataforma web con acceso por roles.',
+    sector: 'CMI · Gestión de información',
+    title: 'Información confiable de personal y nómina',
+    summary: 'Consolidación de datos de colaboradores de cuatro unidades de negocio en tres países.',
     points: [
-      'Pedidos, planeación, traslados y recepción de mercancía',
-      'Permisos por perfil, compañía y cadena',
-      'Reportes de Power BI dentro del sistema',
+      'Integración de información de personal y nómina',
+      'Preparación de datos para estudios y análisis de personal',
     ],
+    value: 'Información unificada y menor esfuerzo de preparación de reportes.',
+    logo: { src: '/portfolio/cmi.webp', alt: 'CMI, Corporación Multi Inversiones' },
   },
   {
-    sector: 'Bienestar · Producto propio',
-    title: 'Ritmoo: reservas y operación para negocios de bienestar',
-    summary: 'Plataforma para varios negocios a la vez, cada uno con sus datos aislados.',
+    sector: 'Ritmoo · Gestión digital',
+    title: 'Plataforma de gestión y reservas',
+    summary: 'Solución digital para organizar la operación de negocios de bienestar y belleza.',
     points: [
-      'Reservas en línea, servicios y personal',
-      'Roles para dueño, gerente y equipo',
-      'Registro de cada acción para auditoría',
+      'Agenda, catálogo de servicios y gestión de clientes',
+      'Cobros, análisis del negocio y recordatorios por WhatsApp',
     ],
+    value: 'Simplifica la atención al cliente y el trabajo administrativo.',
+    logo: { src: '/portfolio/ritmoo.png', alt: 'Ritmoo' },
+    link: { href: 'https://ritmooapp.com', label: 'Conocer Ritmoo' },
   },
 ];
