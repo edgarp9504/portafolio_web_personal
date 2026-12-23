@@ -4,19 +4,28 @@ import { cases } from '../data/cases';
 
 <section id="cases" class="bg2">
   <div class="container">
-    <div class="section-label fade-up">Casos</div>
-    <h2 class="section-title fade-up">Sistemas que ya <span class="accent">construí.</span></h2>
-    <p class="section-sub fade-up">Proyectos completos, del levantamiento a la entrega.</p>
+    <div class="section-label fade-up">Experiencia y proyectos</div>
+    <h2 class="section-title fade-up">Tecnología aplicada a <span class="accent">problemas reales.</span></h2>
+    <p class="section-sub fade-up">Experiencia en soluciones empresariales entregadas entre octubre de 2024 y diciembre de 2026. Los proyectos se presentan por su alcance y el valor que aportan al negocio.</p>
+
+    <dl class="case-stats fade-up" aria-label="Experiencia corporativa">
+      <div><dt>Soluciones entregadas</dt><dd>23</dd></div>
+      <div><dt>Marcas corporativas</dt><dd>4</dd></div>
+      <div><dt>Soluciones de análisis</dt><dd>16</dd></div>
+      <div><dt>Sistemas y datos</dt><dd>7</dd></div>
+    </dl>
 
     <ul class="case-grid">
       {cases.map(c => (
         <li class="case-card fade-up">
+          <div class="case-logo"><img src={c.logo.src} alt={c.logo.alt} loading="lazy" decoding="async" width="180" height="68" /></div>
           <div class="case-sector">{c.sector}</div>
           <h3>{c.title}</h3>
           <p>{c.summary}</p>
           <ul class="case-points">
             {c.points.map(p => <li>{p}</li>)}
           </ul>
+          <p class="case-value"><strong>Valor para el negocio:</strong> {c.value}</p>
           {c.link && <a class="case-link" href={c.link.href}>{c.link.label} →</a>}
         </li>
       ))}
@@ -26,6 +35,43 @@ import { cases } from '../data/cases';
 
 <style>
   .bg2 { background: var(--bg2); }
+  .case-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .75rem;
+    margin: 0;
+  }
+  .case-stats > div {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: .3rem;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--card);
+  }
+  .case-stats dt { font-size: .8rem; color: var(--muted); line-height: 1.4; }
+  .case-stats dd { font-family: var(--font-display); font-weight: 700; font-size: 1.85rem; color: var(--accent); line-height: 1.1; margin: 0; }
+  .case-logo {
+    background: #fff;
+    border-radius: 8px;
+    padding: .6rem;
+    width: 200px;
+    max-width: 100%;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .case-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .case-card .case-value {
+    padding: .75rem;
+    background: rgba(45,212,191,.08);
+    border-radius: 8px;
+    color: var(--text);
+    margin-top: .6rem;
+  }
+  .case-value strong { color: var(--accent); }
   .case-grid {
     list-style: none;
     margin: 2rem 0 0;
@@ -82,5 +128,6 @@ import { cases } from '../data/cases';
 
   @media (max-width: 768px) {
     .case-grid { grid-template-columns: 1fr; }
+    .case-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 </style>

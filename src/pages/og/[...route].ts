@@ -9,7 +9,7 @@ const pages: Record<string, { title: string; description: string }> = {
   home: {
     title: `${SITE.name} · ${SITE.role}`,
     description:
-      'Sistemas y tableros a la medida para tours, transportadoras y hoteles. Cancún y Riviera Maya.',
+      'Datos, inteligencia artificial y automatización para empresas turísticas. Cancún y Riviera Maya.',
   },
 };
 

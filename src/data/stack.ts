@@ -22,6 +22,10 @@ export const stackGroups: StackGroup[] = [
     items: ['Power BI', 'Tableau', 'DAX'],
   },
   {
+    label: 'Inteligencia artificial y aplicaciones',
+    items: ['Azure OpenAI', 'React', 'APIs REST'],
+  },
+  {
     label: 'APIs de Marketing',
     items: ['Google Ads API', 'Meta Ads API', 'TikTok API', 'GA4 API'],
   },
